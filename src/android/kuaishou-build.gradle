@@ -1,0 +1,3 @@
+dependencies {
+    implementation files('libs/monitorsdk-1.0.17.aar')
+}

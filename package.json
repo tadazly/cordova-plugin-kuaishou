@@ -1,0 +1,30 @@
+{
+  "name": "cordova-plugin-kuaishou",
+  "version": "1.0.0",
+  "description": "Cordova Kuaishou SDK 插件",
+  "cordova": {
+    "id": "cordova-plugin-kuaishou",
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tadazly/cordova-plugin-kuaishou.git"
+  },
+  "keywords": [
+    "cordova",
+    "kuaishou",
+    "sdk",
+    "ecosystem:cordova",
+    "cordova-android"
+  ],
+  "author": "tadazly",
+  "license": "Apache 2.0",
+  "bugs": {
+    "url": "https://github.com/tadazly/cordova-plugin-kuaishou/issues"
+  },
+  "homepage": "https://github.com/tadazly/cordova-plugin-kuaishou#readme",
+  "types": "./types/index.d.ts"
+}

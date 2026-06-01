@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns="http://apache.org/cordova/ns/plugins/1.0"
+    id="cordova-plugin-kuaishou" version="1.0.0">
+    <name>KuaishouCordovaPlugin</name>
+    <description>kuaishou Cordova Plugin</description>
+    <license>Apache 2.0</license>
+    <keywords>cordova,kuaishou,sdk</keywords>
+    <repo>https://github.com/tadazly/cordova-plugin-kuaishou.git</repo>
+
+    <preference name="KUAISHOU_APPID" />
+
+    <js-module src="www/Kuaishou.js" name="Kuaishou">
+        <clobbers target="Kuaishou" />
+        <clobbers target="cordova.plugins.Kuaishou" />
+    </js-module>
+
+    <!-- android -->
+    <platform name="android">
+        <config-file parent="/*" target="res/xml/config.xml">
+            <feature name="Kuaishou">
+                <param name="android-package" value="com.tadazly.kuaishou.KuaishouCordovaPlugin" />
+            </feature>
+            <preference name="KUAISHOU_APPID" value="$KUAISHOU_APPID" />
+        </config-file>
+
+        <config-file target="AndroidManifest.xml" parent="/*">
+            <uses-permission android:name="android.permission.INTERNET" />
+            <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+            <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+            <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+        </config-file>
+
+        <source-file src="src/android/KuaishouCordovaPlugin.java" target-dir="src/com/tadazly/kuaishou" />
+        <source-file src="src/android/libs/monitorsdk-1.0.17.aar" target-dir="libs" />
+        <framework src="src/android/kuaishou-build.gradle" custom="true" type="gradleReference" />
+    </platform>
+</plugin>
